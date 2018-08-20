@@ -1,1 +1,5 @@
-Welcome to the Wiki page! I'm re-organizing the README into Wiki pages to contain more detailed and structured guide to use this little script I've created.
+There are two ways to run this script:
+
+1. [Download Courses Using Docker(Highly Recommended)](https://github.com/yoonwaiyan/stackskills-dl/wiki/Download-Courses-Using-Docker)
+
+2. [Setup and Execute Manually](https://github.com/yoonwaiyan/stackskills-dl/wiki/Setup-and-Execute-Manually)
