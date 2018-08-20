@@ -2,6 +2,8 @@ It's highly recommended to run this script if you have Docker installed so that 
 
 To run this script using Docker, you can use both `docker-compose` or run the image manually.
 
+For Windows user: if you're facing issues with volumes, do check out [this issue](https://github.com/yoonwaiyan/stackskills-dl/issues/36) for a possible issue and solution.
+
 ## With Docker Compose
 
 1.  Copy `docker-compose.yml.example` to `docker-compose.yml`. For example:
