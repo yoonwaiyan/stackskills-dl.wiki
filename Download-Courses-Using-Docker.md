@@ -2,7 +2,7 @@ It's highly recommended to run this script if you have Docker installed so that 
 
 To run this script using Docker, you can use both `docker-compose` or run the image manually.
 
-Using docker-compose:
+## With Docker Compose
 
 1.  Copy `docker-compose.yml.example` to `docker-compose.yml`. For example:
 
@@ -19,7 +19,7 @@ $ docker-compose build
 $ docker-compose run stackskills_dl
 ```
 
-Or if you prefer to use Docker directly:
+## Without Docker Compose
 
 ```shell
 $ docker build -t stackskills-dl .
